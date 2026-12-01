@@ -2,8 +2,8 @@
 
 Simple fitness website made with HTML and CSS for the HTML & CSS Basics assignment.
 
-## Live site
-[https://your-username.github.io/bodybuilders-gym/](http://127.0.0.1:5500/html/index.html)
+> ℹ️ This is the **first version** (6 pages) of the project. The final version with Gallery and
+> Dashboard pages and a responsive layout is in **[Web_site](https://github.com/astanaera04-ai/Web_site)**.
 
 ## Team
 Group: SE-2512
